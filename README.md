@@ -6,4 +6,6 @@
 
 Entry for the [Make.fun bounty](https://make.fun/bounty/u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46).
 
-Running `main.py` writes a single mosquito-voiced line, naming the time, a place in the bedroom, and the bite spot, to `/output/entry.txt` (or `./output/entry.txt` when `/output` is unavailable).
+The mosquito is not hiding. At 3:07, by the glowing alarm clock, it bit the exact thumb that hits snooze — and treats the nine-minute snooze as its own return appointment at 3:16.
+
+Running `main.py` writes that single line (83 characters, naming the time, a place in the bedroom, and the bite spot) to `/output/entry.txt`, or `./output/entry.txt` when `/output` is unavailable.
