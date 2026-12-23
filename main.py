@@ -2,7 +2,7 @@
 
 import os
 
-LINE = "3:07 by your alarm clock, I bit the thumb that hits snooze—thanks for booking my 3:16 encore."
+LINE = "3:07 by your glowing alarm clock, I bit your snooze thumb—you just set me for 3:16."
 
 
 def main() -> None:
